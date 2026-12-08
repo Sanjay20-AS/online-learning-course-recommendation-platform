@@ -1,0 +1,2 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+:root{color-scheme:dark} body{background:#0b1020;color:#e8edf7} .panel{background:#121a2e;border:1px solid #26334e;border-radius:16px} .muted{color:#9aa8c2}

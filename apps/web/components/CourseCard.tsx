@@ -1,0 +1,3 @@
+import Link from 'next/link';
+type Course={id:string,title:string,description:string,level:string,skills?:{name:string}[],tags?:string[]};
+export default function CourseCard({course}:{course:Course}){return <Link href={`/courses/${course.id}`} className="panel p-5 block hover:border-cyan-500 transition"><div className="text-xs text-cyan-300 mb-3">{course.level}</div><h3 className="font-semibold text-lg mb-2">{course.title}</h3><p className="muted text-sm line-clamp-3">{course.description}</p><div className="flex flex-wrap gap-2 mt-4">{(course.skills||[]).slice(0,3).map(s=><span key={s.name} className="text-xs bg-slate-800 px-2 py-1 rounded">{s.name}</span>)}</div></Link>}
